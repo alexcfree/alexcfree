@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<a href="https://vk.com/alexcfsi">
+  <img align="left" alt="VKontakte" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/vk.svg" />
+</a>
+<a href="https://t.me/alexcfsi">
+  <img align="left" alt="Aleksandr Telegram" wi
+</a>
